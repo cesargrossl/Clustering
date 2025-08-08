@@ -1,0 +1,8 @@
+{
+  "kmeans_k": 2,
+  "dbscan": {
+    "eps": 0.9451363505027551,
+    "silhouette": 0.6129858072343203,
+    "min_samples": 5
+  }
+}
